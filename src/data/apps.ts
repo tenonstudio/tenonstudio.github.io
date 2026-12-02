@@ -251,17 +251,17 @@ export const apps: App[] = [
     platform: 'macOS 14+',
     tagline: { en: 'Copy once. Find it forever.', zh: '复制过的，都找得回来。' },
     description: {
-      en: 'Clippet keeps a searchable history of everything you copy — text, links, images, files, colors, and rich text — in a keyboard-first panel that docks to any screen edge. Search by type, source, or the text inside an image; pin the clips you reuse on boards, queue several items into a paste stack, and annotate a screenshot before it goes out.',
-      zh: 'Clippet 把复制过的文字、链接、图片、文件、颜色和富文本收进一个可搜索的历史面板，吸附在屏幕任意边缘，键盘优先操作。可以按类型、来源或图片里的文字搜索，把常用内容钉在图板上，把多条内容排进 Paste Stack，发出图片前还能直接标注。'
+      en: 'Clippet keeps a searchable history of everything you copy — text, links, images, files, colors, and rich text — in a keyboard-first panel that docks to any screen edge. Search by type, source, or the text inside an image; pin the clips you reuse on Pinboards, queue several items in Fastboard, and annotate a screenshot before it goes out.',
+      zh: 'Clippet 把复制过的文字、链接、图片、文件、颜色和富文本收进一个可搜索的历史面板，吸附在屏幕任意边缘，键盘优先操作。可以按类型、来源或图片里的文字搜索，把常用内容钉在收藏板上，把多条内容排进快速访问，发出图片前还能直接标注。'
     },
     deck: {
-      en: 'A local-first clipboard history with OCR search, pinboards, a paste stack, and image annotation — all behind one shortcut.',
-      zh: '本地优先的剪贴板历史：OCR 搜索、图板、Paste Stack 和图片标注，都在一个快捷键后面。'
+      en: 'A local-first clipboard history with OCR search, Pinboards, Fastboard, and image annotation — all behind one shortcut.',
+      zh: '本地优先的剪贴板历史：OCR 搜索、收藏板、快速访问和图片标注，都在一个快捷键后面。'
     },
     features: [
       { title: { en: 'Every copy, kept', zh: '复制过的，都留着' }, body: { en: 'Text, links, images, files, colors, and rich text land in one history. Full-text search and OCR find a clip even when the words were only inside a screenshot.', zh: '文字、链接、图片、文件、颜色和富文本都收在同一份历史里。全文搜索和 OCR 连截图里的字也能找到。' } },
-      { title: { en: 'Pinboards', zh: '图板' }, body: { en: 'Pin the links, snippets, and images you reuse onto boards, then jump back to them without searching again. Lock the ones that should not be seen.', zh: '把反复用到的链接、片段和图片钉在图板上，下次直接打开，不用重新搜索。不该被看到的内容可以锁定。' } },
-      { title: { en: 'Paste Stack', zh: 'Paste Stack' }, body: { en: 'Queue several clips and paste them one after another with a single shortcut — handy for forms, checklists, and long replies.', zh: '把多条内容排进队列，用一个快捷键按顺序依次粘贴——填表单、对清单、写长回复都很顺手。' } },
+      { title: { en: 'Pinboards', zh: '收藏板' }, body: { en: 'Pin the links, snippets, and images you reuse onto Pinboards, then jump back to them without searching again. Lock the ones that should not be seen.', zh: '把反复用到的链接、片段和图片钉在收藏板上，下次直接打开，不用重新搜索。不该被看到的内容可以锁定。' } },
+      { title: { en: 'Fastboard', zh: '快速访问' }, body: { en: 'Queue several clips in Fastboard and paste them one after another with a single shortcut — handy for forms, checklists, and long replies.', zh: '把多条内容排进快速访问，用一个快捷键按顺序依次粘贴——填表单、对清单、写长回复都很顺手。' } },
       { title: { en: 'Quick paste', zh: '快速粘贴' }, body: { en: 'Press a number key to paste the matching clip, or open the panel from anywhere with the global shortcut. It docks to any edge of the screen.', zh: '按数字键直接粘贴对应的条目，或用全局快捷键在任何地方打开面板。面板可以吸附在屏幕四边。' } },
       { title: { en: 'Annotate first', zh: '先标注再发出' }, body: { en: 'Rotate, crop, draw arrows, highlight, add shapes, mosaic, or blur an image before it leaves your Mac.', zh: '图片发出之前，可以先旋转、裁剪、画箭头、高亮、加形状、打马赛克或高斯模糊。' } },
       { title: { en: 'Local by default', zh: '本地优先' }, body: { en: 'History lives in a local SQLite database. No account, no analytics; optional iCloud Sync writes only to your private iCloud database and is off by default.', zh: '历史保存在本机 SQLite 数据库里。无需账号、不做分析；可选的 iCloud 同步只写入你自己的 iCloud 私有数据库，默认关闭。' } }
