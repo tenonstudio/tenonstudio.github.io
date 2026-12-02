@@ -112,22 +112,24 @@ entries and the existing download UI will return.
 
 Canonical origin: **https://tenonstudio.org**.
 
-- Cloudflare Pages project: `tenonstudio-github-io`
+The site is served by the Cloudflare project **`tenonstudio-github-io`** in
+Workers & Pages. It is a Worker with static assets, configured by
+`wrangler.jsonc`:
+
 - Build command: `npm run build`
 - Build output: `dist`
-- Custom domains: `tenonstudio.org` (apex) and `www.tenonstudio.org`
-- DNS: proxied CNAME records to `tenonstudio-github-io.pages.dev`; Cloudflare
-  flattens the apex CNAME.
-- `www` redirects to the apex with a zone Redirect Rule.
+- Worker entry: `src/worker.js` — redirects `http` and `www` to the canonical
+  HTTPS apex, then routes directory, `.html`, and 404 requests to `env.ASSETS`
+- Deploy: `npx wrangler deploy` (or `npm run deploy:cf`)
+- Custom domains: `tenonstudio.org` and `www.tenonstudio.org`, both attached to
+  the Worker
+- DNS: the Workers custom-domain setup creates the proxied records
+  automatically; no manual CNAME is required
+- `www.tenonstudio.org/*` and every `http://` request return a 301 to
+  `https://tenonstudio.org/*`
 - `astro.config.mjs` sets the canonical origin used by canonical tags, Open
-  Graph URLs, and the sitemap.
-- Appcasts, `robots.txt`, and the Dodo checkout success URL use the new origin.
-
-Cloudflare Pages deploys through its GitHub integration. As a manual fallback:
-
-```bash
-npx wrangler pages deploy dist --project-name tenonstudio-github-io
-```
+  Graph URLs, and the sitemap
+- Appcasts, `robots.txt`, and the Dodo checkout success URL use the new origin
 
 Existing app builds still point `SUFeedURL` at `tenonstudio.github.io`. Keep
 that host serving `/apps/*/appcast.xml`, or ship a build with the new feed URL;
