@@ -1,6 +1,8 @@
-# tenonstudio.github.io
+# tenonstudio.org
 
-The Tenon / 榫卯工坊 studio site, built with Astro and deployed to GitHub Pages.
+The Tenon / 榫卯工坊 studio site, built with Astro and served at
+**https://tenonstudio.org** by Cloudflare Pages. The GitHub Pages workflow is
+kept as a legacy mirror.
 
 ## Structure
 
@@ -106,6 +108,31 @@ use `DownloadsPausedPanel`, and the old DMG files have been removed from
 `public/apps/*/downloads`. To restore downloads, add `download` back to the app
 entries and the existing download UI will return.
 
+## Domain
+
+Canonical origin: **https://tenonstudio.org**.
+
+- Cloudflare Pages project: `tenonstudio-github-io`
+- Build command: `npm run build`
+- Build output: `dist`
+- Custom domains: `tenonstudio.org` (apex) and `www.tenonstudio.org`
+- DNS: proxied CNAME records to `tenonstudio-github-io.pages.dev`; Cloudflare
+  flattens the apex CNAME.
+- `www` redirects to the apex with a zone Redirect Rule.
+- `astro.config.mjs` sets the canonical origin used by canonical tags, Open
+  Graph URLs, and the sitemap.
+- Appcasts, `robots.txt`, and the Dodo checkout success URL use the new origin.
+
+Cloudflare Pages deploys through its GitHub integration. As a manual fallback:
+
+```bash
+npx wrangler pages deploy dist --project-name tenonstudio-github-io
+```
+
+Existing app builds still point `SUFeedURL` at `tenonstudio.github.io`. Keep
+that host serving `/apps/*/appcast.xml`, or ship a build with the new feed URL;
+the appcast files now reference `tenonstudio.org` download URLs.
+
 ## Checkout
 
 All six shipping apps have paid Dodo Payments checkout:
@@ -179,4 +206,5 @@ meta refresh plus `location.replace`. GitHub Pages serves the generated
 paths, so test the redirect by opening `/404.html` directly or by serving
 `dist/` with a 404 fallback.
 
-GitHub Pages is deployed from `dist/` by `.github/workflows/deploy.yml`.
+GitHub Pages is still deployed from `dist/` by `.github/workflows/deploy.yml` as
+a legacy mirror.

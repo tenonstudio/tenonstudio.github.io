@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tenonstudio.github.io/sitemap.xml
+Sitemap: https://tenonstudio.org/sitemap.xml

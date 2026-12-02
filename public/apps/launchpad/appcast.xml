@@ -5,11 +5,11 @@
         <item>
             <title>0.3.36</title>
             <pubDate>Mon, 16 Nov 2026 17:53:10 +0800</pubDate>
-            <link>https://tenonstudio.github.io/apps/launchpad/</link>
+            <link>https://tenonstudio.org/apps/launchpad/</link>
             <sparkle:version>20261116.21</sparkle:version>
             <sparkle:shortVersionString>0.3.36</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://tenonstudio.github.io/apps/launchpad/downloads/Launchpad-0.3.36.zip" length="4495163" type="application/octet-stream" sparkle:edSignature="RXXYwc2cwLl9ILs77Zz7jXqKOjvFNrUc7b8D6xHt/9SLIOMNom8vqFBrn52nLLZX+eNZVz3WDBay8g8yXmMjAQ=="/>
+            <enclosure url="https://tenonstudio.org/apps/launchpad/downloads/Launchpad-0.3.36.zip" length="4495163" type="application/octet-stream" sparkle:edSignature="RXXYwc2cwLl9ILs77Zz7jXqKOjvFNrUc7b8D6xHt/9SLIOMNom8vqFBrn52nLLZX+eNZVz3WDBay8g8yXmMjAQ=="/>
             <description><![CDATA[<h2>Launchpad 0.3.36</h2>
 <ul>
 <li>窗口模式支持拖动 app 到 Dock / 废纸篓；拖到废纸篓自动打开卸载器。</li>

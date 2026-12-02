@@ -5,7 +5,7 @@
         <item>
             <title>0.4.1</title>
             <pubDate>Tue, 17 Nov 2026 06:01:01 +0800</pubDate>
-            <link>https://tenonstudio.github.io/apps/bubble/</link>
+            <link>https://tenonstudio.org/apps/bubble/</link>
             <sparkle:version>20261117</sparkle:version>
             <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
@@ -47,18 +47,18 @@
 
 <p>Bubble remains a local-first utility: no account, subscription, or in-app purchase is required.</p>
 ]]></description>
-            <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble-0.4.1.zip" length="6177509" type="application/octet-stream" sparkle:edSignature="4EP0kblglsZzRhiZd40J9dUb1+UQrGlpJLTYkXOoRZ62/qZg0lkMkwLW+jiWPxgMaVywRaJYSrFd6GA0lgfbBw=="/>
+            <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble-0.4.1.zip" length="6177509" type="application/octet-stream" sparkle:edSignature="4EP0kblglsZzRhiZd40J9dUb1+UQrGlpJLTYkXOoRZ62/qZg0lkMkwLW+jiWPxgMaVywRaJYSrFd6GA0lgfbBw=="/>
             <sparkle:deltas>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261117-20261115.delta" sparkle:deltaFrom="20261115" length="1309954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l7RCXD8uDknJoIg4lhGjwZH4pAOCs4mD0nsr+2FvIq/hqeF7Z0IlkI/upGK4nSHVWdrRzVTVuTJXPjgLoCkkCw=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261117-20261114.20.delta" sparkle:deltaFrom="20261114.20" length="3148226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3ShR+pUWwS/HtDeaAEp1c7KUuiHV8ZujD6/2mnjCq6C6+inmBad16EiMu8h4RWUPwJlPsly+J19ZblbtvtlAAg=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261117-20261114.19.delta" sparkle:deltaFrom="20261114.19" length="3151770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PqHmTj6cI4VjreIzEUcpOP2YWT8KKNM4U4zPfAWoieyjPMKRR/LMNAIQOQqBmrd9sVimkar/4gWmT77w7pPBCQ=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261117-20261114.18.delta" sparkle:deltaFrom="20261114.18" length="3162006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GLEnSmcWogwxwNK3hBTYmWBP0M3ia026G3MCKl/ELqv06XR92WDM/0fucKMg7Yvu8MIH8sKmWFjs3AJJrImsAg=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261117-20261114.17.delta" sparkle:deltaFrom="20261114.17" length="3152458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fgl8zHwJ3rkcXVWKCO3HNKnuS64fDDKdobelTSh0UYoZt0VU/4KaoZ0ep9DNVvMPwD47o4Ns5/cQlLkSDFJnCQ=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261117-20261115.delta" sparkle:deltaFrom="20261115" length="1309954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l7RCXD8uDknJoIg4lhGjwZH4pAOCs4mD0nsr+2FvIq/hqeF7Z0IlkI/upGK4nSHVWdrRzVTVuTJXPjgLoCkkCw=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261117-20261114.20.delta" sparkle:deltaFrom="20261114.20" length="3148226" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3ShR+pUWwS/HtDeaAEp1c7KUuiHV8ZujD6/2mnjCq6C6+inmBad16EiMu8h4RWUPwJlPsly+J19ZblbtvtlAAg=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261117-20261114.19.delta" sparkle:deltaFrom="20261114.19" length="3151770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PqHmTj6cI4VjreIzEUcpOP2YWT8KKNM4U4zPfAWoieyjPMKRR/LMNAIQOQqBmrd9sVimkar/4gWmT77w7pPBCQ=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261117-20261114.18.delta" sparkle:deltaFrom="20261114.18" length="3162006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GLEnSmcWogwxwNK3hBTYmWBP0M3ia026G3MCKl/ELqv06XR92WDM/0fucKMg7Yvu8MIH8sKmWFjs3AJJrImsAg=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261117-20261114.17.delta" sparkle:deltaFrom="20261114.17" length="3152458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fgl8zHwJ3rkcXVWKCO3HNKnuS64fDDKdobelTSh0UYoZt0VU/4KaoZ0ep9DNVvMPwD47o4Ns5/cQlLkSDFJnCQ=="/>
             </sparkle:deltas>
         </item><item>
             <title>0.4.0</title>
             <pubDate>Sun, 15 Nov 2026 03:47:19 +0800</pubDate>
-            <link>https://tenonstudio.github.io/apps/bubble/</link>
+            <link>https://tenonstudio.org/apps/bubble/</link>
             <sparkle:version>20261115</sparkle:version>
             <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
@@ -87,22 +87,22 @@
 </ul>
 <p>This build is signed with an Apple Development certificate and is not notarised. It is intended for local testing.</p>
 ]]></description>
-            <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble-0.4.0.zip" length="5785921" type="application/octet-stream" sparkle:edSignature="AMC/M7OyRHVFKJqbM/vUMjV/jeYQvVZh47RKxdjToq+EEohtaDFEjzp7yAuzuhFAJ1CI6uQpWUj5wYsMhxZpAw=="/>
+            <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble-0.4.0.zip" length="5785921" type="application/octet-stream" sparkle:edSignature="AMC/M7OyRHVFKJqbM/vUMjV/jeYQvVZh47RKxdjToq+EEohtaDFEjzp7yAuzuhFAJ1CI6uQpWUj5wYsMhxZpAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261115-20261114.20.delta" sparkle:deltaFrom="20261114.20" length="1250266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QjO0VSIPOwRTQKZNrArxPBsZtTOZW+ArVZOcRyITZH8xLNbYr6Yg1wfe3HxWxfKTZovC0PfDvWkRJmMyl5h/Bg=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261115-20261114.19.delta" sparkle:deltaFrom="20261114.19" length="1272898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qh083mSHc4wOCbkfoNdu9PPkm+u+/JYlpfWGVn+jtZci5tbavcTZyrM8Tti+xdu0qetNKMdTJxITpQ5dyTAQAQ=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261115-20261114.18.delta" sparkle:deltaFrom="20261114.18" length="1276834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ShUhFgFiX87m4+YqnWHRbUfoB0tzxv/Xh6iWWCuFqfAmlgkWAVTXNVViO3utyaFWYqHQiFfBRfFpAqxbEeVbAA=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261115-20261114.17.delta" sparkle:deltaFrom="20261114.17" length="1275718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hhrtpKNvpjR+x7p71TrkixJCWTDMmmrYsQU3f79M9r6QSTQjH9rMzGdz5jooom3JUBSmOVHboLju7l9RtqzuAA=="/>
-                <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble20261115-20261114.16.delta" sparkle:deltaFrom="20261114.16" length="1281970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nODYsvUTnE6JvxFRb9KvN6i1Rd2BHE6ySsKnGyYYhH0d8Wdt8PimaGA3X1I+0FRabr8cjznrETzm9kj7nLMvDg=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261115-20261114.20.delta" sparkle:deltaFrom="20261114.20" length="1250266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QjO0VSIPOwRTQKZNrArxPBsZtTOZW+ArVZOcRyITZH8xLNbYr6Yg1wfe3HxWxfKTZovC0PfDvWkRJmMyl5h/Bg=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261115-20261114.19.delta" sparkle:deltaFrom="20261114.19" length="1272898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qh083mSHc4wOCbkfoNdu9PPkm+u+/JYlpfWGVn+jtZci5tbavcTZyrM8Tti+xdu0qetNKMdTJxITpQ5dyTAQAQ=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261115-20261114.18.delta" sparkle:deltaFrom="20261114.18" length="1276834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ShUhFgFiX87m4+YqnWHRbUfoB0tzxv/Xh6iWWCuFqfAmlgkWAVTXNVViO3utyaFWYqHQiFfBRfFpAqxbEeVbAA=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261115-20261114.17.delta" sparkle:deltaFrom="20261114.17" length="1275718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hhrtpKNvpjR+x7p71TrkixJCWTDMmmrYsQU3f79M9r6QSTQjH9rMzGdz5jooom3JUBSmOVHboLju7l9RtqzuAA=="/>
+                <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble20261115-20261114.16.delta" sparkle:deltaFrom="20261114.16" length="1281970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nODYsvUTnE6JvxFRb9KvN6i1Rd2BHE6ySsKnGyYYhH0d8Wdt8PimaGA3X1I+0FRabr8cjznrETzm9kj7nLMvDg=="/>
             </sparkle:deltas>
         </item><item>
             <title>0.3.0</title>
             <pubDate>Sat, 14 Nov 2026 18:16:59 +0800</pubDate>
-            <link>https://tenonstudio.github.io/apps/bubble/</link>
+            <link>https://tenonstudio.org/apps/bubble/</link>
             <sparkle:version>20261114.4</sparkle:version>
             <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://tenonstudio.github.io/apps/bubble/downloads/Bubble-0.3.0.zip" length="6471532" type="application/octet-stream" sparkle:edSignature="GrgYZit6WhN5xx/DqcoBnz+h1cY6XcmOznt3szmjihkfBBcpSQI3thsOu0cJB3i1sysEetAT8hmzyamG1XnPBg=="/>
+            <enclosure url="https://tenonstudio.org/apps/bubble/downloads/Bubble-0.3.0.zip" length="6471532" type="application/octet-stream" sparkle:edSignature="GrgYZit6WhN5xx/DqcoBnz+h1cY6XcmOznt3szmjihkfBBcpSQI3thsOu0cJB3i1sysEetAT8hmzyamG1XnPBg=="/>
         </item>
     </channel>
 </rss>

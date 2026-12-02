@@ -134,7 +134,7 @@ export function checkoutURL(slug: string, tier: CheckoutTier): string | null {
   const host = checkoutMode === 'live'
     ? 'https://checkout.dodopayments.com'
     : 'https://test.checkout.dodopayments.com';
-  const success = new URL(`https://tenonstudio.github.io/apps/${slug}/buy/success/`);
+  const success = new URL(`https://tenonstudio.org/apps/${slug}/buy/success/`);
   const url = new URL(`${host}/buy/${productID}`);
   url.searchParams.set('redirect_url', success.toString());
   return url.toString();
