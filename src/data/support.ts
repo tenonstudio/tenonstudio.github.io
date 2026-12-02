@@ -268,8 +268,8 @@ const profiles: Record<string, SupportProfile> = {
       zh: 'App Store 版本通过 Mac App Store 更新。14 天试用和一次买断由 StoreKit 处理；重新安装后可在付费墙中使用「恢复购买」。'
     },
     data: {
-      en: 'History is stored in a local SQLite database. The optional MCP server is off by default and only listens on 127.0.0.1. No account or cloud sync is used.',
-      zh: '历史保存在本机 SQLite 数据库。可选的 MCP 服务默认关闭，只监听 127.0.0.1。不需要账号，也不同步到云端。'
+      en: 'History is stored in a local SQLite database. No account is required; optional iCloud Sync is off by default and writes only to your private iCloud database.',
+      zh: '历史保存在本机 SQLite 数据库。无需账号；可选的 iCloud 同步默认关闭，只写入你自己的 iCloud 私有数据库。'
     }
   },
   clutch: {

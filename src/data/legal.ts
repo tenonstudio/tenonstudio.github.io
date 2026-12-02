@@ -16,14 +16,24 @@ export type LegalDocument = {
 const updated = { en: 'Last updated: November 2026', zh: '最后更新：2026 年 11 月' };
 
 type PrivacyProfile = {
+  lead?: Localized;
+  updated?: Localized;
+  children?: Localized;
+  information: Localized;
   storage: Localized;
   content: Localized;
   network: Localized;
   purchases: Localized;
+  sharing: Localized;
   choices: Localized;
+  security: Localized;
 };
 
 const privacyDefaults: PrivacyProfile = {
+  information: {
+    en: 'We do not require an account and the app does not include third-party analytics or advertising SDKs. The app does not collect your name, email address, clipboard content, keystrokes, or files. If you email support, we receive your email address and the message you send. If you choose to share crash reports with Apple, Apple may make those reports available to us under its own policy.',
+    zh: '我们不需要账号，App 也不包含第三方分析或广告 SDK。App 不会收集你的姓名、邮箱地址、剪贴板内容、按键输入或文件。如果你发邮件给支持，我们会收到你的邮箱地址和邮件内容。如果你选择向 Apple 共享崩溃报告，Apple 可能按其政策让我们看到这些报告。'
+  },
   storage: {
     en: 'App settings and data are stored locally on your device. We do not provide accounts or cloud sync.',
     zh: 'App 设置和数据保存在你的设备上。我们不提供账号或云同步。'
@@ -40,9 +50,17 @@ const privacyDefaults: PrivacyProfile = {
     en: 'If you purchase a license, payment is handled by the provider shown at checkout.',
     zh: '如果你购买授权，支付由结账页所示的支付服务商处理。'
   },
+  sharing: {
+    en: 'We do not sell personal data. Depending on the app and how you obtained it, we share data only with the providers involved: Apple for App Store distribution, StoreKit purchases, and crash reports you choose to share; Dodo Payments for license purchases; RevenueCat for Follow Pro; and update hosting for Sparkle. These providers process data under their own privacy policies and may process it in other countries. We may also disclose data when required by law.',
+    zh: '我们不会出售个人数据。视 App 和获取渠道而定，我们只会与相关服务商共享数据：Apple（App Store 分发、StoreKit 购买，以及你选择共享的崩溃报告）、Dodo Payments（授权购买）、RevenueCat（Follow Pro）和 Sparkle 更新托管。这些服务商按各自隐私政策处理数据，可能在其它国家处理。法律要求时，我们也可能披露数据。'
+  },
   choices: {
     en: 'You can reset app data from the app or by removing it from your device.',
     zh: '你可以在 App 内重置数据，或从设备中移除 App 来删除数据。'
+  },
+  security: {
+    en: 'App data stays on your device and is protected by the device’s security. Protect your device with a passcode and keep your Apple ID secure. No method of storage or transmission is completely secure.',
+    zh: 'App 数据保存在你的设备上，并由设备的安全机制保护。请使用密码保护设备，并妥善保管 Apple ID。没有任何存储或传输方式是绝对安全的。'
   }
 };
 
@@ -180,25 +198,46 @@ const privacyProfiles: Record<string, Partial<PrivacyProfile>> = {
     }
   },
   clippet: {
+    updated: { en: 'Last updated: December 2026', zh: '最后更新：2026 年 12 月' },
+    children: {
+      en: 'Clippet is rated 4+ on the App Store and is designed for general audiences. The app itself does not collect personal data from users, including children. If you are a parent or guardian and have questions about this policy, please contact us.',
+      zh: 'Clippet 在 App Store 的年龄评级为 4+，面向一般用户。App 本身不收集用户（包括儿童）的个人数据。如果你是家长或监护人并对本政策有疑问，请联系我们。'
+    },
+    lead: {
+      en: 'Clippet is local-first: your history stays on your Mac unless you turn on iCloud Sync, which stores a copy in your private iCloud database.',
+      zh: 'Clippet 本地优先：历史默认只留在这台 Mac；只有你开启 iCloud 同步后，副本才会存入你自己的 iCloud 私有数据库。'
+    },
+    information: {
+      en: 'Tenon Studio does not require an account and does not collect your clipboard content, files, keystrokes, or usage analytics. If you enable iCloud Sync, your content is stored in your private iCloud database by Apple on your behalf; we cannot read it. If you email support, we receive your email address and message. If you choose to share crash reports with Apple, Apple may make them available to us under its policy.',
+      zh: 'Tenon Studio 不需要账号，也不收集你的剪贴板内容、文件、按键输入或使用分析。如果你开启 iCloud 同步，内容由 Apple 存入你自己的 iCloud 私有数据库，我们无法读取。如果你发邮件给支持，我们会收到你的邮箱地址和邮件内容。如果你选择向 Apple 共享崩溃报告，Apple 可能按其政策让我们看到这些报告。'
+    },
     storage: {
-      en: 'Clipboard history is stored in a local SQLite database inside the app container. Settings, pinboards, and license state are stored locally.',
-      zh: '剪贴板历史保存在 App 容器内的本地 SQLite 数据库。设置、图板和授权状态也保存在本机。'
+      en: 'Clipboard history, pinboards, and filter boards are stored in a local SQLite database inside the app container. Settings and license state are stored locally. If you turn on iCloud Sync, a copy of your clipboard history, pinboards, and filter boards is stored in your private iCloud database (CloudKit); sync is off by default.',
+      zh: '剪贴板历史、收藏板和筛选视图保存在 App 容器内的本地 SQLite 数据库。设置和授权状态也保存在本机。如果你开启 iCloud 同步，剪贴板历史、收藏板和筛选视图的副本会存入你自己的 iCloud 私有数据库（CloudKit）；同步默认关闭。'
     },
     content: {
-      en: 'Text, images, links, files, and colors you copy are processed on your Mac. OCR and search run locally. The optional MCP server is off by default and listens only on 127.0.0.1.',
-      zh: '你复制的文字、图片、链接、文件和颜色都在 Mac 上处理。OCR 和搜索在本机运行。可选的 MCP 服务默认关闭，只监听 127.0.0.1。'
+      en: 'Text, images, links, files, colors, and rich text you copy are processed on your Mac. OCR, search, link previews, and image annotation run locally. Optional iCloud Sync writes sync payloads to your private iCloud database only when you enable it; it does not send your content to Tenon Studio.',
+      zh: '你复制的文字、图片、链接、文件、颜色和富文本都在 Mac 上处理。OCR、搜索、链接预览和图片标注都在本机运行。可选的 iCloud 同步只在你开启后，把同步数据写入你自己的 iCloud 私有数据库，不会发送给 Tenon Studio。'
     },
     network: {
-      en: 'Clippet does not upload clipboard content. The Mac App Store handles updates and purchases; optional MCP clients connect over localhost only.',
-      zh: 'Clippet 不会上传剪贴板内容。更新和购买由 Mac App Store 处理；可选的 MCP 客户端只通过 localhost 连接。'
+      en: 'Clippet does not include analytics or advertising. Link previews are off by default; when enabled, Clippet fetches the page you copied directly from your Mac, so that website sees a normal request. iCloud Sync uses Apple CloudKit to write to your private database; the developer has no access to it. The Mac App Store handles updates and purchases.',
+      zh: 'Clippet 不含分析或广告。链接预览默认关闭；开启后，Clippet 会从你的 Mac 直接请求你复制的网页，该网站会收到普通网络请求。iCloud 同步通过 Apple CloudKit 写入你的私有数据库，开发者无法访问。更新和购买由 Mac App Store 处理。'
     },
     purchases: {
       en: 'The App Store build uses Apple StoreKit for the 14-day trial and one-time purchase. Apple handles payment; we receive only the entitlement state.',
       zh: 'App Store 版本使用 Apple StoreKit 处理 14 天试用和一次买断。支付由 Apple 处理；我们只接收授权状态。'
     },
+    sharing: {
+      en: 'We do not sell personal data. For Clippet, data is handled only by Apple: App Store distribution, StoreKit purchases, CloudKit for optional iCloud Sync, and crash reports you choose to share. Link previews, when enabled, connect directly from your Mac to the website you copied; those sites have their own policies. We may disclose data when required by law.',
+      zh: '我们不会出售个人数据。Clippet 只涉及 Apple：App Store 分发、StoreKit 购买、可选 iCloud 同步使用的 CloudKit，以及你选择共享的崩溃报告。开启链接预览后，你的 Mac 会直接连接你复制的网站，这些网站有自己的隐私政策。法律要求时，我们也可能披露数据。'
+    },
     choices: {
-      en: 'Delete individual items, clear history, or reset the database in Clippet’s settings. Locked and ignored items follow your local settings.',
-      zh: '你可以在 Clippet 设置中删除单条记录、清除历史或重置数据库。锁定项和忽略规则按本地设置生效。'
+      en: 'Delete individual items, clear history, or reset the database in Clippet’s settings. Disabling iCloud Sync stops future syncing; data already in iCloud can be removed from System Settings → Apple ID → iCloud → Manage Account Storage. Locked and ignored items follow your local settings.',
+      zh: '你可以在 Clippet 设置中删除单条记录、清除历史或重置数据库。关闭 iCloud 同步会停止后续同步；已存入 iCloud 的数据可以在 系统设置 → Apple ID → iCloud → 管理账户存储 中删除。锁定项和忽略规则按本地设置生效。'
+    },
+    security: {
+      en: 'Local data is protected by your Mac’s security. Data in iCloud is protected by your Apple ID and Apple’s security. With iCloud Sync off, Clippet keeps your content on this Mac. No method of storage or transmission is completely secure.',
+      zh: '本地数据由 Mac 的安全机制保护；iCloud 中的数据由你的 Apple ID 和 Apple 的安全机制保护。关闭 iCloud 同步时，Clippet 只把内容留在这台 Mac 上。没有任何存储或传输方式是绝对安全的。'
     }
   },
   clutch: {
@@ -296,11 +335,11 @@ export function privacyFor(app: App): LegalDocument {
 
   return {
     title: { en: 'Privacy Policy', zh: '隐私政策' },
-    lead: {
+    lead: profile.lead ?? {
       en: `${app.name} is designed to keep your data on your device.`,
       zh: `${app.name} 的设计目标是让你的数据留在这台设备上。`
     },
-    updated,
+    updated: profile.updated ?? updated,
     sections: [
       {
         title: { en: 'Scope', zh: '适用范围' },
@@ -311,10 +350,7 @@ export function privacyFor(app: App): LegalDocument {
       },
       {
         title: { en: 'Information we collect', zh: '我们收集的信息' },
-        body: {
-          en: 'We do not require an account and the app does not include third-party analytics or advertising SDKs. The app does not collect your name, email address, clipboard content, keystrokes, or files. If you email support, we receive your email address and the message you send. If you choose to share crash reports with Apple, Apple may make those reports available to us under its own policy.',
-          zh: '我们不需要账号，App 也不包含第三方分析或广告 SDK。App 不会收集你的姓名、邮箱地址、剪贴板内容、按键输入或文件。如果你发邮件给支持，我们会收到你的邮箱地址和邮件内容。如果你选择向 Apple 共享崩溃报告，Apple 可能按其政策让我们看到这些报告。'
-        }
+        body: profile.information
       },
       {
         title: { en: 'Data stored on your device', zh: '保存在设备上的数据' },
@@ -334,10 +370,7 @@ export function privacyFor(app: App): LegalDocument {
       },
       {
         title: { en: 'Sharing', zh: '共享' },
-        body: {
-          en: 'We do not sell personal data. Depending on the app and how you obtained it, we share data only with the providers involved: Apple for App Store distribution, StoreKit purchases, and crash reports you choose to share; Dodo Payments for license purchases; RevenueCat for Follow Pro; and update hosting for Sparkle. These providers process data under their own privacy policies and may process it in other countries. We may also disclose data when required by law.',
-          zh: '我们不会出售个人数据。视 App 和获取渠道而定，我们只会与相关服务商共享数据：Apple（App Store 分发、StoreKit 购买，以及你选择共享的崩溃报告）、Dodo Payments（授权购买）、RevenueCat（Follow Pro）和 Sparkle 更新托管。这些服务商按各自隐私政策处理数据，可能在其它国家处理。法律要求时，我们也可能披露数据。'
-        }
+        body: profile.sharing
       },
       {
         title: { en: 'Retention and deletion', zh: '保留与删除' },
@@ -348,10 +381,7 @@ export function privacyFor(app: App): LegalDocument {
       },
       {
         title: { en: 'Security', zh: '安全' },
-        body: {
-          en: 'App data stays on your device and is protected by the device’s security. Protect your device with a passcode and keep your Apple ID secure. No method of storage or transmission is completely secure.',
-          zh: 'App 数据保存在你的设备上，并由设备的安全机制保护。请使用密码保护设备，并妥善保管 Apple ID。没有任何存储或传输方式是绝对安全的。'
-        }
+        body: profile.security
       },
       {
         title: { en: 'Your rights', zh: '你的权利' },
@@ -362,7 +392,7 @@ export function privacyFor(app: App): LegalDocument {
       },
       {
         title: { en: 'Children', zh: '儿童' },
-        body: {
+        body: profile.children ?? {
           en: 'The apps are not directed to children under 13, or the minimum age required in your country. We do not knowingly collect personal data from children.',
           zh: '这些 App 不面向 13 岁以下（或你所在国家规定的最低年龄以下）的儿童。我们不会有意收集儿童的个人数据。'
         }

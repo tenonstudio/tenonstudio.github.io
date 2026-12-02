@@ -264,7 +264,7 @@ export const apps: App[] = [
       { title: { en: 'Paste Stack', zh: 'Paste Stack' }, body: { en: 'Queue several clips and paste them one after another with a single shortcut — handy for forms, checklists, and long replies.', zh: '把多条内容排进队列，用一个快捷键按顺序依次粘贴——填表单、对清单、写长回复都很顺手。' } },
       { title: { en: 'Quick paste', zh: '快速粘贴' }, body: { en: 'Press a number key to paste the matching clip, or open the panel from anywhere with the global shortcut. It docks to any edge of the screen.', zh: '按数字键直接粘贴对应的条目，或用全局快捷键在任何地方打开面板。面板可以吸附在屏幕四边。' } },
       { title: { en: 'Annotate first', zh: '先标注再发出' }, body: { en: 'Rotate, crop, draw arrows, highlight, add shapes, mosaic, or blur an image before it leaves your Mac.', zh: '图片发出之前，可以先旋转、裁剪、画箭头、高亮、加形状、打马赛克或高斯模糊。' } },
-      { title: { en: 'Local by default', zh: '本地优先' }, body: { en: 'History lives in a local SQLite database. No account, no sync, no analytics; the optional MCP server only listens on 127.0.0.1.', zh: '历史保存在本机 SQLite 数据库里。无需账号、不同步、不做分析；可选的 MCP 服务只监听 127.0.0.1。' } }
+      { title: { en: 'Local by default', zh: '本地优先' }, body: { en: 'History lives in a local SQLite database. No account, no analytics; optional iCloud Sync writes only to your private iCloud database and is off by default.', zh: '历史保存在本机 SQLite 数据库里。无需账号、不做分析；可选的 iCloud 同步只写入你自己的 iCloud 私有数据库，默认关闭。' } }
     ],
     specs: [
       { label: { en: 'Platform', zh: '平台' }, value: { en: 'macOS 14+\nUniversal', zh: 'macOS 14+\nUniversal' } },
